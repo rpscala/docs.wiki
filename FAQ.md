@@ -12,7 +12,7 @@ InteliJを使っているのが半数以上。(勉強会調べ　)
 
 
 [ScalaText - ドワンゴの新人研修テキスト](https://dwango.github.io/scala_text/)
-
+[CODEPREP](https://codeprep.jp/books?tag=Scala)
 
 ## 初級〜中級
 
