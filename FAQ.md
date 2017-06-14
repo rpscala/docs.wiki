@@ -11,7 +11,7 @@ InteliJを使っているのが半数以上。(勉強会調べ　)
 ### 何を見て勉強すれば良い?
 
 
-[ScalaText - ドワンゴの新人研修テキスト](https://dwango.github.io/scala_text/)
+[ScalaText - ドワンゴの新人研修テキスト](https://dwango.github.io/scala_text/)  
 [CODEPREP](https://codeprep.jp/books?tag=Scala)
 
 ## 初級〜中級
