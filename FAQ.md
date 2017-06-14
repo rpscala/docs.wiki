@@ -12,3 +12,11 @@ InteliJを使っているのが半数以上。(勉強会調べ　)
 
 
 [ScalaText - ドワンゴの新人研修テキスト](https://dwango.github.io/scala_text/)
+
+
+## 初級〜中級
+
+### XXに使う良いライブラリ無い？
+
+[Awesome scala](https://github.com/lauris/awesome-scala)
+
