@@ -9,7 +9,7 @@
 ### オンラインで少し書きたい
 
 * [ScalaFiddle](https://scalafiddle.io/)
-
+* [paiza.io](https://paiza.io/projects/new)
 
 ---
 
