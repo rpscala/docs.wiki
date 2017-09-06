@@ -15,11 +15,6 @@
 * [ScalaText - ドワンゴの新人研修テキスト](https://dwango.github.io/scala_text/)  
 * [CODEPREP](https://codeprep.jp/books?tag=Scala)
 
-### 本は何を買えばいいですか？
-
-* [Scalaスケーラブルプログラミング第3版](https://book.impress.co.jp/books/1116101021)（いわゆる『コップ本』）
-* [Scala関数型デザイン&プログラミング ―Scalazコントリビューターによる関数型徹底ガイド](http://book.impress.co.jp/books/1114101091)（いわゆる『FP in Scala 日本語版』）
-
 ---
 
 ## 初級〜中級
@@ -31,3 +26,15 @@
 ### Play Frameworkを使い始めるのに良い資料ある？
 
 [Qiita ponkotuyさんの記事](http://qiita.com/ponkotuy/items/b5c7bd8c7e5a2418559f)
+
+### 本は何を買えばいいですか？
+
+* [Scalaスケーラブルプログラミング第3版](https://book.impress.co.jp/books/1116101021)（いわゆる『コップ本』）
+
+## 中級
+
+### 本は何を買えばいいですか？
+
+* [Scala関数型デザイン&プログラミング ―Scalazコントリビューターによる関数型徹底ガイド](http://book.impress.co.jp/books/1114101091)（いわゆる『FP in Scala 日本語版』）
+
+
