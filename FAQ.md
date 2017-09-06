@@ -6,6 +6,11 @@
 * 次点でEclipse。後は、Emacs,Sublime textなど  
 * 最近はVS codeもいいですよ(takezoux2)  
 
+### オンラインで少し書きたい
+
+* [ScalaFiddle](https://scalafiddle.io/)
+
+
 ---
 
 ## 初心者
