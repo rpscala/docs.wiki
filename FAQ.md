@@ -23,3 +23,6 @@
 
 [Awesome scala](https://github.com/lauris/awesome-scala)
 
+### Play Frameworkを使い始めるのに良い資料ある？
+
+[Qiita ponkotuyさんの記事](http://qiita.com/ponkotuy/items/b5c7bd8c7e5a2418559f)
