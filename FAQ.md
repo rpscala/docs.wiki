@@ -6,8 +6,9 @@
 * 次点でEclipse。後は、Emacs,Sublime textなど  
 * 最近はVS codeもいいですよ(takezoux2)  
 
-### オンラインで少し書きたい
+### オンラインで少し動かしたい
 
+* [Scastie](https://scastie.scala-lang.org/)
 * [ScalaFiddle](https://scalafiddle.io/)
 * [paiza.io](https://paiza.io/projects/new)
 
