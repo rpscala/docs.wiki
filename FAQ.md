@@ -9,6 +9,7 @@
 ### オンラインで少し動かしたい
 
 * [Scastie](https://scastie.scala-lang.org/)
+  * 依存性を解決できる
 * [ScalaFiddle](https://scalafiddle.io/)
 * [paiza.io](https://paiza.io/projects/new)
 
