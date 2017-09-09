@@ -9,7 +9,7 @@
 ### オンラインで少し動かしたい
 
 * [Scastie](https://scastie.scala-lang.org/)
-  * 依存性を解決できる
+  * 任意のライブラリを追加し使用できる
 * [ScalaFiddle](https://scalafiddle.io/)
 * [paiza.io](https://paiza.io/projects/new)
 
