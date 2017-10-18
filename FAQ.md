@@ -21,6 +21,7 @@
 
 * [ScalaText - ドワンゴの新人研修テキスト](https://dwango.github.io/scala_text/)  
 * [CODEPREP](https://codeprep.jp/books?tag=Scala)
+* [ScalaExercises](https://www.scala-exercises.org/)
 
 ---
 
