@@ -13,6 +13,14 @@
 * [ScalaFiddle](https://scalafiddle.io/)
 * [paiza.io](https://paiza.io/projects/new)
 
+### WebFrameworkは何が主流？
+
+1. Play frameworkがかなり多い
+1. Scalatraも聞く事がある
+1. 日本ではSkinnyFrameworkを聞くことが有る
+1. ミドルウェアに近い部分ではakka-http(sprayの後継)も聞くことがある
+1. Finagle,Lift(古い企業のみ)
+
 ---
 
 ## 初心者
